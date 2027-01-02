@@ -22,7 +22,7 @@ I'm a Computer Science graduate from **Batangas State University (Magna Cum Laud
 - 🎓 Google-certified in **Cybersecurity, Data Analysis with Python, Project Management and Professional AI**
 - 🤝 Former **President of ACCESS**, leading workshops and student developer projects for 4 years
 - 📱 **Top 2 Samsung Galaxy Campus Ambassador** in the Philippines
-- 🔎 **Open to:** entry-level roles in software development, QA, data and cybersecurity, and open to collaboration on web, IoT and community-driven projects
+- 🔎 **Open to:** entry-level roles in software development, QA, data and cybersecurity, IT related roles and open to collaboration on web, IoT and community-driven projects
 
 ---
 
