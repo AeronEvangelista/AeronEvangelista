@@ -6,9 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/aeronevangelista"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/aeron-evangelista-97b243286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:mr.aeronevangelista@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/AeronEvangelista"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
@@ -176,18 +175,12 @@ English (Professional) · Tagalog (Native)
 
 I'm open to **entry-level opportunities** in software development, QA, data and cybersecurity, and to collaboration on web, IoT and community-driven projects.
 
-📧 [mr.aeronevangelista@gmail.com](mailto:mr.aeronevangelista@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/aeronevangelista)
+📧 [mr.aeronevangelista@gmail.com](mailto:mr.aeronevangelista@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/aeron-evangelista-97b243286/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AeronEvangelista/AeronEvangelista/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AeronEvangelista/AeronEvangelista/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/AeronEvangelista/AeronEvangelista/output/pacman-contribution-graph.svg">
 </picture>
-
----
-
-<p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=AeronEvangelista&icon=0&color=0" alt="Visitor count"></a>
-</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
